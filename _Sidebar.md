@@ -2,3 +2,5 @@
 * [Tutorials](#)
   * [Moving an Object (Keyboard)](https://github.com/ammaraslam10/JGameEngine/wiki/Moving-an-Object-(Keyboard))
   * [Animating an Object](https://github.com/ammaraslam10/JGameEngine/wiki/Animating-an-Object)
+  * [Collisions I - Handling](https://github.com/ammaraslam10/JGameEngine/wiki/Handling-Collisions)
+  * [Collisions II - Avoiding](https://github.com/ammaraslam10/JGameEngine/wiki/Avoiding-Collisions)
