@@ -10,12 +10,13 @@ Right:
 
 .
 
+The engine can automatically split a grid of images into sub-images for animation. here it is specified that player1l.png has a grid of 1 image(s) of size 32px vertically and 4 images of size 32px horizontally. This image will now be ready for animation. `sprite_up` and `sprite_down` could also be done for more control.
 ```Java
 sprite_left = e.sprite(this, "player_1l.png", 1, 32, 4, 32);
 sprite_right = e.sprite(this, "player_1r.png", 1, 32, 4, 32);
 ```
 
-The engine can automatically split a grid of images into sub-images for animation. here it is specified that player1l.png has a grid of 1 image(s) of size 32px vertically and 4 images of size 32px horizontally. This image will now be ready for animation. `sprite_up` and `sprite_down` could also be done for more control.
+Keyboard events have been discussed before already. Here, we draw `sprite_left` if the left key is being pressed or the up key is being pressed and `sprite_right` if the any other key is being pressed.
 
 ```Java
 if(e.keyPressed("left") || e.keyPressed("up"))
@@ -23,7 +24,8 @@ if(e.keyPressed("left") || e.keyPressed("up"))
 else
     e.spriteDraw(sprite_right);
 ```
-The movement code has been discussed before already. There is now an additional condition that will draw `sprite_left` if the left key or up key is being pressed and `sprite_right` if the any other key is being pressed.
+
+But what if no keyboard key is being pressed? in that case we set the `image_speed` to 0, else if a key is being pressed, we want a decent animation speed. If the animation speed is 0, the image will not change! Needless to say that the animation speed can be controlled on the fly using this variable. The current animation frame may also be selected using the `image_index` variable.
 
 ```Java
 if(!(e.keyPressing("left") || e.keyPressing("right") || e.keyPressing("up") || e.keyPressing("down"))) {
@@ -34,7 +36,6 @@ if(!(e.keyPressing("left") || e.keyPressing("right") || e.keyPressing("up") || e
     sprite_right.image_speed = 0.75;	    
 }
 ```
-But what if no keyboard key is being pressed? in that case we set the `image_speed` to 0, else if a key is being pressed, we want a decent animation speed. If the animation speed is 0, the image will not change! Needless to say that the animation speed can be controlled on the fly using this variable. The current animation frame may also be selected using the `image_index` variable.
 
 Full Code:
 
