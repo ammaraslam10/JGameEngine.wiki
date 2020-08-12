@@ -4,3 +4,4 @@
   * [Animating an Object](https://github.com/ammaraslam10/JGameEngine/wiki/Animating-an-Object)
   * [Collisions I - Handling](https://github.com/ammaraslam10/JGameEngine/wiki/Handling-Collisions)
   * [Collisions II - Avoiding](https://github.com/ammaraslam10/JGameEngine/wiki/Avoiding-Collisions)
+  * [Moving around a Map (Camera)](https://github.com/ammaraslam10/JGameEngine/wiki/Moving-around-a-map-(Camera))
