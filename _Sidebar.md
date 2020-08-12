@@ -5,3 +5,4 @@
   * [Collisions I - Handling](https://github.com/ammaraslam10/JGameEngine/wiki/Handling-Collisions)
   * [Collisions II - Avoiding](https://github.com/ammaraslam10/JGameEngine/wiki/Avoiding-Collisions)
   * [Moving around a Map (Camera)](https://github.com/ammaraslam10/JGameEngine/wiki/Moving-around-a-map-(Camera))
+  * [Using Maps from Tiled (JTiledUtility)](https://github.com/ammaraslam10/JTiledUtility/wiki/Detailed-Tutorial)
