@@ -14,10 +14,10 @@ class DummyBox extends JGameEngine.Object implements JGameEngine.Collision {
     }
 }
 ```
-After this, we will implement all of the abstract methods.. In the start method, we create and add a `CollisionMask` to the game space, the position of the mask will be relative to the position of the object.
+After this, we will implement all of the abstract methods.. In the start method, we create and add a `CollisionMask` to the game space, the position of the mask will be relative to the position of the object. Adding a mask at 0, 0 in this context means to add a mask at a distance of 0, 0 from the object's x, y position.
 ```Java
 @Override public void start() { 
-	mask = e.collisionMaskAdd(this, x, y, 32, 32);
+	mask = e.collisionMaskAdd(this, 0, 0, 32, 32);
 }
 ```
 Finally, we handle movements and draw a rectangle [https://github.com/ammaraslam10/JGameEngine/wiki/Moving-an-Object-(Keyboard)]((Look here)) but we need to do another thing, we need to define an action that will happen as long as the collision is occuring
@@ -31,7 +31,7 @@ Similarly, we can create another box that is static but also has a `Collision Ma
 class HappyBox extends JGameEngine.Object implements JGameEngine.Collision {
     JGameEngine.CollisionMask mask;
     @Override public void start() { 
-	mask = e.collisionMaskAdd(this, x, y, 64, 64);
+	mask = e.collisionMaskAdd(this, 0, 0, 64, 64);
     }
     @Override public void update() {
 	e.drawRect(x, y, 64, 64);
@@ -47,7 +47,7 @@ class DummyBox extends JGameEngine.Object implements JGameEngine.Collision {
 	this.e = e;
     }
     @Override public void start() { 
-	mask = e.collisionMaskAdd(this, x, y, 32, 32);
+	mask = e.collisionMaskAdd(this, 0, 0, 32, 32);
     }
     @Override public void update() {
         if(e.keyPressing("left")) x -= 15 * e.deltaTime;
@@ -68,7 +68,7 @@ class HappyBox extends JGameEngine.Object implements JGameEngine.Collision {
 	this.e = e;
     }
     @Override public void start() { 
-	mask = e.collisionMaskAdd(this, x, y, 64, 64);
+	mask = e.collisionMaskAdd(this, 0, 0, 64, 64);
 	x = 200;
 	y = 200;
     }
