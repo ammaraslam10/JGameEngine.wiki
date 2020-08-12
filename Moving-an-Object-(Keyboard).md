@@ -1,4 +1,7 @@
 Imagine that there's a simple box that needs to be moved around by the keyboard directional keys. We want to check if a keyboard key is being held down and if that is the case, change the position of the object accordingly.
+We create a box and save the reference to the `JGameEngine` Object by the constructor, this will be used a lot.
+
+There's also an `update()` method that's overridden. This is called every frame. It is essentially a `loop`. Here, we keep drawing a rectangle.
 ```Java
 class DummyBox extends JGameEngine.Object {
     JGameEngine e;
