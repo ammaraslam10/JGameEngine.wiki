@@ -8,7 +8,9 @@ The code afterwards sets the font size and draws the current time in millisecond
 ```java
 class dummyClock extends JGameEngine.Object {
     JGameEngine e;
-    public dummyClock(JGameEngine e) { this.e = e; }
+    public dummyClock(JGameEngine e) { 
+        this.e = e; 
+    }
 
     @Override public void update() {
         String time = String.valueOf(System.currentTimeMillis());
@@ -17,7 +19,8 @@ class dummyClock extends JGameEngine.Object {
               e.cameraWidth() / 2 - e.textWidth(time) / 2, 
               e.cameraHeight() / 2);
     }
-    @Override public void start() { }
+
+    @Override public void start() {} // We will use this in the future
 }
 ```
 Now we define the main class ClockTest that extends to JGameEngine. This object will control the Game essentially. Here, the class creates a new window with the title "JGameEngine test" and adds an object of the class `dummyClock` that was discussed above. The `start()` and `update()` only run when the Object is added using `objectAdd()` method!
