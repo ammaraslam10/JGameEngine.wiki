@@ -1,3 +1,7 @@
+Here's a visual representation of what a Camera represents:
+
+<img src="https://user-images.githubusercontent.com/40186412/90037108-37300b00-dcdd-11ea-8ece-d225aa92870d.png" height="300px">
+
 The Camera is an Object that can be attached to another Object (i.e. Player). This will cause the object to be followed by the camera such that the object always appears to be stationary and the environment appears to be moving.
 
 If we set it to follow at an offset of (0, 0) i.e. `e.cameraFollow(this, 0 , 0)` the box will appear at top left corner. We want the object to be at the center of the screen, so we take the help of `cameraWidth()` and `cameraHeight()`, these methods give information about how much the camera can see (If `cameraDistance` isn't set, this size is the same is the size of the window)
