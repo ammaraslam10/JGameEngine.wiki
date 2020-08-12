@@ -1,9 +1,26 @@
 Imagine that there's a simple box that needs to be moved around by the keyboard directional keys. We want to check if a keyboard key is being held down and if that is the case, change the position of the object accordingly.
+```Java
+class DummyBox extends JGameEngine.Object {
+    JGameEngine e;
+    public DummyBox(JGameEngine e) { 
+        this.e = e; 
+    }
+    @Override public void update() {
+	e.drawRect(x, y, 32, 32);
+    }
+}
+```
+We can check if a keyboard button is being held through the `keyPressing(String)` method of the engine. The parameter takes in the name of the key that needs to be checked. We check all of the directional keys (left, right, up, down) and add or subtract some amount to the position of the box.
 
-Keyboard inputs can be checked through the `keyPressing(String)` method of the engine. The parameter takes in the name of the key that needs to be checked. We check all of the directional keys (left, right, up, down) and add or subtract some amount to the position of the box.
-
+```Java 
+if(e.keyPressing("left")) {
+    x -= 30 * e.deltaTime; 
+}
+```
 The amount `30 * e.deltaTime` has a reason. The 30 is an arbitrary number; deltaTime is the amount of time that took the previous iteration of the [Game Loop](#) to run. This is important because all iterations of the game loop will take different amount of time to run, but we want our movement to appear smooth regardless of the delay.
 
+
+Full Code:
 ```Java
 class DummyBox extends JGameEngine.Object {
     JGameEngine e;
