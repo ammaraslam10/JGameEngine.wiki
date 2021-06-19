@@ -1,4 +1,4 @@
-This code might look a bit daunting at first. Animation is just a set of images that move really fast to give the illusion of motion. Here we have a set of slime animation (these assets can be found by a simple "rpg maker character sheet" or "rpg maker monster sheet", there are free to use resources available too)
+This code might look a bit daunting at first. Animation is just a set of images that move really fast to give the illusion of motion. Here we have a set of slime animation (these assets can be found by a simple "rpg maker character sheet" or "rpg maker monster sheet" search on the Internet, there are free to use resources available too)
 
 Left:
 
