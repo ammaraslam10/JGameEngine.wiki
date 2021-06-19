@@ -64,12 +64,14 @@ class DummyBox extends JGameEngine.Object implements JGameEngine.Collision {
     @Override public void update() {
 	double movement = 15 * e.deltaTime;
 
+        /*
 	// draw all collision tests
 	e.drawColor(e.color(0, 255, 0));
 	e.drawRect(x - movement, y, movement, 32);
 	e.drawRect(x + 32, y, movement, 32);
 	e.drawRect(x, y  - movement, 32, movement);
 	e.drawRect(x, y + 32, 32, movement);
+        */
 
 	// Check
 	if(e.keyPressing("left") && e.collisionBoxTest(x - movement, y, movement, 32).size() == 0) 
