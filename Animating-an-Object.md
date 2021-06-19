@@ -16,7 +16,7 @@ sprite_left = e.sprite(this, "player_1l.png", 1, 32, 4, 32);
 sprite_right = e.sprite(this, "player_1r.png", 1, 32, 4, 32);
 ```
 
-Keyboard events have been discussed before already. Here, we draw `sprite_left` if the left key is being pressed or the up key is being pressed and `sprite_right` if the any other key is being pressed.
+Keyboard events have been discussed before already. Here, we draw `sprite_left` if the left key is being pressed or the up key is being pressed and `sprite_right` if the any other key is being pressed. Note that when a grid of images is defined as a sprite, they animate automatically according to the `image_speed`
 
 ```Java
 if(e.keyPressed("left") || e.keyPressed("up"))
